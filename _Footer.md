@@ -1,1 +1,1 @@
-[http://www.goingelectric.de/forum/goingelectric-crowdfunding/aktuelle-uebersicht-crowdfunding-ladepunkte-t11659.html](AKTUELLER STATUS: Crowdfunding Ladepunkte)
+[AKTUELLER STATUS: Crowdfunding Ladepunkte](http://www.goingelectric.de/forum/goingelectric-crowdfunding/aktuelle-uebersicht-crowdfunding-ladepunkte-t11659.html)
